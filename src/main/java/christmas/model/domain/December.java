@@ -1,6 +1,7 @@
-package christmas.domain;
+package christmas.model.domain;
 
 import java.time.LocalDate;
+import java.util.List;
 
 public class December {
     private static final Integer PREFIX_YEAR = 2023;
@@ -21,7 +22,8 @@ public class December {
         return new December(LocalDate.of(PREFIX_YEAR, PREFIX_MONTH, day), false);
     }
 
-    private static boolean isStar(int day) {
-        return day == 3 || day == 10 || day == 17 || day == 24 || day == 25 || day == 31;
+    public static boolean isStar(int day) {
+        List<Integer> starDays = List.of(3, 10, 17, 24, 25, 31);
+        return starDays.contains(day);
     }
 }

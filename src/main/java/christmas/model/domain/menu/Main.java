@@ -1,4 +1,4 @@
-package christmas.domain.menu;
+package christmas.model.domain.menu;
 
 public enum Main {
     T_BONE_STEAK("티본스테이크", 55_000),

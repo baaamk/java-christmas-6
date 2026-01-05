@@ -1,14 +1,14 @@
-package christmas.domain.menu;
+package christmas.model.domain.menu;
 
-public enum Drink {
-    ZERO_COKE("제로콜라", 3_000),
-    RED_WINE("레드와인", 60_000),
-    CHAMPAGNE("샴페인", 25_000);
+public enum Appetizer {
+    MUSHROOM_SOUP("양송이수프", 6_000),
+    TAPAS("타파스", 5_500),
+    CAESAR_SALAD("시저샐러드", 8_000);
 
     private final String menu;
     private final int price;
 
-    Drink(String menu, int price) {
+    Appetizer(String menu, int price) {
         this.menu = menu;
         this.price = price;
     }
